@@ -298,7 +298,13 @@ class Chair_Survey_Manager {
                     <button id="stop-scanner" class="button">Stop Camera</button>
                 </div>
                 <div class="scanner-ui">
-                    <div id="scanner-video-wrapper"><video id="scanner-video" autoplay playsinline></video></div>
+                    <div id="scanner-video-wrapper">
+                        <video id="scanner-video"
+                            autoplay
+                            playsinline
+                            muted
+                            style="width:100%;height:100%;object-fit:cover;">
+                        </video></div>
                     <div id="scanner-overlay"></div>
                 </div>
 
@@ -332,8 +338,13 @@ class Chair_Survey_Manager {
         <div id="barcodeScannerModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.7);z-index:99999;padding:40px;">
             <div style="background:#fff;padding:20px;border-radius:8px;max-width:700px;margin:auto;position:relative;">
                 <h3>Scan Barcode</h3>
-                <div style="width:100%;max-height:480px;overflow:hidden;">
-                    <video id="barcodeScannerVideo" style="width:100%;height:auto;"></video>
+                <div style="width:100%;max-height:480px;overflow:hidden;"> 
+                    <video id="barcodeScannerVideo"
+                        autoplay
+                        playsinline
+                        muted
+                        style="width:100%;height:auto;object-fit:cover;">
+                    </video>
                 </div>
                 <div style="margin-top:8px;">
                     <button id="closeScanner" class="button">Close</button>
